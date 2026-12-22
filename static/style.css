@@ -12,9 +12,9 @@ body {
     margin: 0;
     padding: 0;
     background-image: url("https://s00.yaplakal.com/pics/pics_original/8/4/3/15834348.jpg");
-    background-size: cover;         /* Растягивает картинку на весь экран без пустых полос */
-    background-position: center;    /* Центрирует картинку */
-    background-repeat: no-repeat;   /* Не даёт картинке повторяться плиткой */
+    background-size: cover;       
+    background-position: center;    
+    background-repeat: no-repeat;  
     background-attachment: fixed; 
 }
 
