@@ -3,17 +3,47 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>CineRank - Добавить фильм</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+
 </head>
 <body>
-        <nav class="navbar">
+  <nav class="navbar">
     <div class="container nav-container">
-        <a class="logo">ITStep Academy Astana</a>
-        
+        <div class="logo-row">
+            <img src="https://images.meme-arsenal.com/ef29a9e36b06604a41206825ed52aa69.jpg" alt="ITStep Logo">
+            <a class="logo">ITStep Academy Astana</a>
+        </div>
+        <span class="logo-subtitle">Web Python</span>
     </div>
 </nav>
-    <h1>Каталог фильмов</h1>
-
-    
+<div class = "form-container"> 
+    <h1>Добавить фильм в CineRank</h1>
+    <form action="/add" method = "POST">
+         <div class="form-group">
+            <label for="title">Название фильма:</label>
+            <input type="text" id="title" name="title" placeholder="Например: Интерстеллар" required>
+        </div>
+          <div class="form-group">
+            <label for="rating">Оценка (от 1 до 10):</label>
+            <input type="number" id="rating" name="rating" min="1" max="10" placeholder="8" required>
+        </div>
+              <div class="form-group">
+            <label for="genre">Жанр:</label>
+            <select id="genre" name="genre">
+                <option value="Фантастика">Фантастика</option>
+                <option value="Триллер">Триллер</option>
+                <option value="Комедия">Комедия</option>
+                <option value="Драма">Драма</option>
+            </select>
+        </div>
+         <div class="form-group">
+            <label for="review">Ваш отзыв:</label>
+            <textarea id="review" name="review" rows="3" placeholder="Напишите пару слов о фильме..."></textarea>
+        </div>
+        <button type="submit">Добавить фильм</button>
+  </form>
+    </div>
 </body>
 </html>

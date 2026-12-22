@@ -1,0 +1,101 @@
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+body {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-image: url("https://s00.yaplakal.com/pics/pics_original/8/4/3/15834348.jpg");
+    background-size: cover;         /* Растягивает картинку на весь экран без пустых полос */
+    background-position: center;    /* Центрирует картинку */
+    background-repeat: no-repeat;   /* Не даёт картинке повторяться плиткой */
+    background-attachment: fixed; 
+}
+
+.navbar img{
+    height: 25px;
+    width: 25px;
+}
+.navbar {
+    background-color: #F8FAFC;
+    border-bottom: 1px solid #DDD5EE;
+    padding: 4px 0;
+    position: sticky;
+    top: 0;
+    z-index: 50;
+}
+.nav-container {
+    display: flex;
+    flex-direction: column; 
+    align-items: flex-start;
+    gap: 4px;               
+}
+
+.logo-row {
+    display: flex;           
+    align-items: center;     
+    gap: 8px;              
+}
+.logo{
+    font-size: 14px;
+    font-weight: bold;
+    color: indigo;
+    text-decoration: none;
+}
+
+.logo-subtitle {
+    font-size: 12px;       
+    color: #666;           
+    margin-top: auto; 
+    padding-left: 33px;      
+}
+
+.form-container{
+    padding-top: 150px;
+    font-size: 16px;
+    color:lavender;
+    margin-left: 12px;
+}
+.form-container h1 {
+    margin-top: 30px;     
+    margin-bottom: 30px;  
+    margin-left: 24px;    
+}
+.form-group{
+    font-size: 22px;
+    color:#DDD5EE;
+    margin: 16px 18px;
+}
+
+.form-group input,
+.form-group select,
+.form-group label,
+.form-group textarea{
+    margin: 6px 4px;
+    vertical-align: top;
+}
+
+.form-group select,
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+    font-size: 16px;
+    color: #888888;                                
+    font-style: italic;                           
+}
+button{
+    padding: 4px;
+    margin-left: 14px; 
+    font-size: 16px;
+    font-style: italic;
+}
+
+button:hover{
+    color: #6831C9;
+
+}
